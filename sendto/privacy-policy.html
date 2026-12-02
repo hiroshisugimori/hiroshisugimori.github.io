@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="SendToのプライバシーポリシー。Privacy policy for SendTo for Android. 日本語 / English.">
 <title>SendTo — プライバシーポリシー / Privacy Policy</title>
-<link rel="canonical" href="https://hiroshisugimori.github.io/sendto/privacy-policy.html">
+<link rel="canonical" href="https://hamsoft2026.com/sendto/privacy-policy.html">
 <style>
 :root { color-scheme: light; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #242333; background: #f6f5fa; line-height: 1.85; }
 * { box-sizing: border-box; }
@@ -36,19 +36,19 @@ footer { margin-top: 36px; padding-top: 20px; border-top: 1px solid #ded7ed; }
 <header>
 <p class="meta">SendTo · Android · <code>jp.hamsoft.sendto</code></p>
 <h1>プライバシーポリシー<br><span lang="en">Privacy Policy</span></h1>
-<p class="meta">最終更新日 / <span lang="en">Last updated</span>: <time datetime="2026-11-21">2026-11-21</time></p>
+<p class="meta">最終更新日 / <span lang="en">Last updated</span>: <time datetime="2026-12-02">2026-12-02</time></p>
 <nav aria-label="言語 / Language"><a href="#ja" lang="ja">日本語</a><a href="#en" lang="en">English</a></nav>
 </header>
 <section id="ja" lang="ja" aria-labelledby="ja-title">
 <h2 id="ja-title">日本語</h2>
 <h3>1. 適用範囲・お問い合わせ</h3>
-<p>本ポリシーは、SendTo開発者（以下「開発者」）が提供するAndroidアプリ「SendTo」に適用されます。SendToは、利用者が選択したファイルを、指定したSMBサーバー／NAS、Google Drive、OneDrive、Dropboxへコピー・移動・ZIPコピーするアプリです。SendTo独自のアカウント登録はありません。</p>
+<p>本ポリシーは、SendTo開発者（以下「開発者」）が提供するAndroidアプリ「SendTo」に適用されます。SendToは、利用者が選択したファイルを、指定したSMBサーバー／NAS、Google Drive、OneDrive、Dropbox、端末内・SDカードのフォルダへコピー・移動・ZIPコピーするアプリです。Googleフォトへの写真・動画のコピー・移動にも対応します（ZIPは非対応）。SendTo独自のアカウント登録はありません。</p>
 <p>個人情報の取り扱いに関するお問い合わせ：<a href="mailto:hamsoft2026@gmail.com">hamsoft2026@gmail.com</a>（SendTo開発者）</p>
 <h3>2. アプリが取り扱う情報と利用目的</h3>
 <ul>
 <li><strong>選択したファイル：</strong>Androidのファイル選択・共有機能で利用者が指定したファイルの内容、名前、サイズ、種類、参照URIを、転送、進行状況の表示、重複名の確認に使用します。</li>
 <li><strong>保存先・接続情報：</strong>保存先の表示名、ホスト名／IPアドレス、ポート、共有名、ドメイン、ユーザー名、SMBパスワード、フォルダのパス／ID／名前を、接続および保存先の再利用に使用します。フォルダ選択時は、保存先のフォルダ情報を取得します。</li>
-<li><strong>Googleアカウント情報：</strong>選択したアカウントのメールアドレスと、Googleが発行する認証・認可情報を、Google Driveへの接続に使用します。GoogleアカウントのパスワードをSendToが取得することはありません。</li>
+<li><strong>Googleアカウント情報：</strong>選択したアカウントのメールアドレスと、Googleが発行する認証・認可情報を、Google Drive・Googleフォトへの接続に使用します。GoogleアカウントのパスワードをSendToが取得することはありません。</li>
 <li><strong>設定・端末の状態：</strong>表示設定、Wi-Fi未接続時の警告サイズ、購入状態などを端末に保存します。警告を表示するためネットワークの接続状態を確認します。この確認のためにGPS位置情報を取得することはありません。</li>
 <li><strong>共有ショートカット：</strong>保存先の表示名とアプリ内の識別子をAndroidへ渡し、共有先候補として表示します。SMBパスワードをショートカットに含めることはありません。</li>
 </ul>
@@ -59,10 +59,12 @@ footer { margin-top: 36px; padding-top: 20px; border-top: 1px solid #ded7ed; }
 <p>ZIP作成やOneDrive・Dropboxへのアップロード準備では、選択したファイルの一時コピーをアプリのキャッシュ領域に作成する場合があります。一時ファイルは処理終了・失敗・キャンセル時に削除します。アプリが強制終了した場合はキャッシュに残る場合があります。</p>
 <p>選択したファイルと転送に必要な情報は、端末から利用者が指定した保存先へ送信されます。開発者はファイル転送用の中継サーバーを運営しておらず、利用者のファイルやSMB認証情報を開発者のサーバーへ自動送信する仕組みはありません。SMB接続には指定したサーバーとの認証が伴います。</p>
 <p>Google Drive連携ではOAuthの<code>drive.file</code>権限を使用します。アクセス対象はSendToが作成したファイル・フォルダ、または利用者がSendToに利用を許可した対象に限定され、Drive全体への包括的なアクセス権限を要求しません。許可範囲でフォルダの一覧・名前・ID・親子関係を参照し、フォルダ作成、重複名確認、ファイルのアップロードを行います。</p>
+<p>Googleフォト連携では、OAuthの<code>photoslibrary.appendonly</code>権限で写真・動画のアップロードとアルバム作成を行い、<code>photoslibrary.readonly.appcreateddata</code>権限でSendToが作成したアルバムの一覧・名前・ID・書き込み可否を確認します。Googleフォトのライブラリ全体の閲覧権限は要求しません。選択した写真・動画とファイル名などの必要な情報をGoogleへHTTPSで直接送信し、選択したアルバムに追加します。選択したアカウントのメールアドレス、保存先アルバムのID・名前を端末に保存して保存先を再利用します。</p>
+<p>端末内・SDカードの保存先はAndroid標準のフォルダ選択機能で利用者が許可したフォルダです。フォルダのURIと継続的なアクセス権を保持し、再起動後の保存に使用します。端末内の全ファイルへの包括的なアクセス権は要求しません。この保存処理のためにファイルをクラウドへ送信することはありませんが、広告や購入確認の通信は別途行われる場合があります。アプリデータの削除やアンインストールにより、このアプリに保持されたフォルダへのアクセス権を解除できます。</p>
 <p>Google APIから取得した情報は利用者向けのファイル転送・保存先管理に使用し、広告ターゲティング、販売、機械学習モデルの学習には使用しません。SendToによるGoogle API情報の利用・他のアプリへの転送は、Limited Use要件を含む<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>に従います。</p>
 <p>コピーでは元ファイルを保持します。移動では確認ダイアログを表示し、転送が成功したファイルの元ファイルを削除します。元ファイルの削除ができない場合は、転送先と元の場所の両方にファイルが残ることがあります。</p>
 <h3>4. 広告</h3>
-<p>SendToはGoogle AdMob（Google Mobile Ads SDK）を使用します。SDKは広告配信、分析、不正防止のため、IPアドレス（おおよその地域の推定を含む）、アプリや広告の操作情報、診断・性能情報、広告IDやアプリセットIDなどの端末・アカウント識別子を自動的に収集し、Googleへ送信します。詳細は<a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">GoogleのSDKデータ開示</a>をご確認ください。SendToが選択ファイルの内容、SMB認証情報、Driveから取得した情報を広告のターゲティング情報としてSDKへ渡すことはありません。</p>
+<p>SendToはGoogle AdMob（Google Mobile Ads SDK）を使用します。SDKは広告配信、分析、不正防止のため、IPアドレス（おおよその地域の推定を含む）、アプリや広告の操作情報、診断・性能情報、広告IDやアプリセットIDなどの端末・アカウント識別子を自動的に収集し、Googleへ送信します。詳細は<a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">GoogleのSDKデータ開示</a>をご確認ください。SendToが選択ファイルの内容、SMB認証情報、Google Drive・Googleフォトから取得した情報を広告のターゲティング情報としてSDKへ渡すことはありません。</p>
 <p>Androidの設定で、対応する広告IDの削除・リセット等を行えます。広告IDの変更だけですべてのSDK通信や情報収集が停止するわけではありません。</p>
 <p>広告非表示ライセンスを購入済みとアプリが判定している間は、バナー広告を読み込みません。再インストールなどで購入状態の復元が完了していない場合は、広告が表示されることがあります。購入後もGoogle Playへの購入状態の照会は行われ、Googleが既に取得した情報が購入により自動削除されるわけではありません。</p>
 <h3>5. 広告非表示ライセンス・購入情報</h3>
@@ -74,8 +76,8 @@ footer { margin-top: 36px; padding-top: 20px; border-top: 1px solid #ded7ed; }
 <ul>
 <li>保存先情報は、保存先を削除するまで端末に保持されます。保存先を削除すると、その設定と対応する保存済みSMBパスワードを削除し、対応する共有ショートカットの削除・無効化をAndroidへ要求します。</li>
 <li>その他の端末内設定は、設定変更、Androidからのアプリデータ削除、アンインストール等で削除・変更できます。バックアップ内の情報は端末やバックアップサービスの設定で管理してください。</li>
-<li>NAS、Google Drive、OneDrive、Dropboxに転送したファイルは、保存先やアプリを削除しても消えません。保存先のサービスや管理機能で別途削除してください。</li>
-<li>Google Driveへの許可は<a href="https://myaccount.google.com/connections">Googleアカウントの接続管理</a>で取り消せます。許可の取り消しは転送済みファイルの削除を意味せず、アプリ内の保存先削除だけではGoogleへの許可は取り消されません。</li>
+<li>NAS、Google Drive、Googleフォト、OneDrive、Dropbox、端末内・SDカードに保存したファイルは、保存先やアプリを削除しても消えません。保存先のサービスや管理機能で別途削除してください。</li>
+<li>Google Drive・Googleフォトへの許可は<a href="https://myaccount.google.com/connections">Googleアカウントの接続管理</a>で取り消せます。許可の取り消しは転送済みファイルの削除を意味せず、アプリ内の保存先削除だけではGoogleへの許可は取り消されません。</li>
 <li>Googleが保有する広告・購入等の記録はGoogleの保持方針に従います。アプリデータの削除は購入の取り消し・返金にはなりません。</li>
 </ul>
 <p>問い合わせメールでは、送信元メールアドレス、本文、任意の添付情報を受け取り、回答と問題調査のために使用し、その目的や適用される義務に必要な期間保持します。不要なパスワードや機密ファイルは送らないでください。開発者が保有する問い合わせ情報の確認・削除については上記連絡先にお問い合わせください。開発者が保有していない端末・保存先の情報は、利用者自身で管理してください。</p>
@@ -90,13 +92,13 @@ footer { margin-top: 36px; padding-top: 20px; border-top: 1px solid #ded7ed; }
 <section id="en" lang="en" aria-labelledby="en-title">
 <h2 id="en-title">English</h2>
 <h3>1. Scope and contact</h3>
-<p>This policy applies to SendTo for Android, provided by the developer of SendTo (“the developer”). SendTo copies, moves, or ZIP-compresses and copies files you select to an SMB server/NAS, Google Drive, OneDrive, or Dropbox destination you specify. There is no separate SendTo account registration.</p>
+<p>This policy applies to SendTo for Android, provided by the developer of SendTo (“the developer”). SendTo copies, moves, or ZIP-compresses and copies files you select to an SMB server/NAS, Google Drive, OneDrive, Dropbox, or a device/SD card folder you specify. It also copies and moves photos and videos to Google Photos (ZIP is not supported there). There is no separate SendTo account registration.</p>
 <p>For privacy inquiries, contact the developer of SendTo at <a href="mailto:hamsoft2026@gmail.com">hamsoft2026@gmail.com</a>.</p>
 <h3>2. Information handled and purposes</h3>
 <ul>
 <li><strong>Selected files:</strong> Contents, names, sizes, types, and reference URIs of files you select through Android's file picker or sharing features are used to transfer files, display progress, and check for duplicate names.</li>
 <li><strong>Destinations and credentials:</strong> Destination labels, hostnames/IP addresses, ports, shares, domains, usernames, SMB passwords, and folder paths/IDs/names are used to connect and reuse destinations. Folder information is retrieved when you browse a destination.</li>
-<li><strong>Google account information:</strong> The selected account's email address and authentication/authorization information issued by Google are used to connect to Google Drive. SendTo does not obtain your Google account password.</li>
+<li><strong>Google account information:</strong> The selected account's email address and authentication/authorization information issued by Google are used to connect to Google Drive and Google Photos. SendTo does not obtain your Google account password.</li>
 <li><strong>Settings and device state:</strong> Display preferences, the warning threshold for transfers without Wi-Fi, and license status are stored on your device. Network connection state is checked to display warnings; this check does not obtain GPS location.</li>
 <li><strong>Sharing shortcuts:</strong> Destination labels and internal identifiers are provided to Android to display sharing suggestions. Shortcuts do not include SMB passwords.</li>
 </ul>
@@ -107,10 +109,12 @@ footer { margin-top: 36px; padding-top: 20px; border-top: 1px solid #ded7ed; }
 <p>Creating ZIP archives and preparing OneDrive or Dropbox uploads may create temporary copies of selected files in the app cache. These are deleted when processing finishes, fails, or is cancelled. Files may remain in the cache if the app is forcibly terminated.</p>
 <p>Selected files and necessary transfer information are sent from your device to your chosen destination. The developer does not operate a file-transfer relay server, and the app does not automatically send your files or SMB credentials to a developer server. SMB connections involve authentication with your chosen server.</p>
 <p>Google Drive integration uses the OAuth <code>drive.file</code> scope. Access is limited to files and folders created by SendTo or authorized by you for use with SendTo, rather than unrestricted access to your entire Drive. Within that scope, SendTo reads folder listings, names, IDs, and parent relationships, creates folders, checks duplicate names, and uploads files.</p>
+<p>Google Photos integration uses the OAuth <code>photoslibrary.appendonly</code> scope to upload photos and videos and create albums, and <code>photoslibrary.readonly.appcreateddata</code> to retrieve the list, names, IDs, and write availability of albums created by SendTo. It does not request access to browse your entire Google Photos library. Selected photos and videos and necessary information such as file names are sent directly to Google over HTTPS and added to the chosen album. The selected account's email address and destination album ID and name are stored on your device to reuse the destination.</p>
+<p>Device and SD card destinations are folders you authorize through Android's system folder picker. SendTo retains the folder URI and persistent access permission for use after app restarts. It does not request unrestricted access to all files on your device. Local saving does not upload files to a cloud service, although advertising and purchase checks may separately use the network. Clearing app data or uninstalling the app removes its retained folder access permissions.</p>
 <p>Information obtained through Google APIs is used for user-facing file transfers and destination management, not advertising targeting, sale, or training machine learning models. SendTo's use and transfer to other apps of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
 <p>Copying keeps the original file. Moving displays a confirmation dialog and deletes each original after its transfer succeeds. If source deletion fails, both the source and destination copies may remain.</p>
 <h3>4. Advertising</h3>
-<p>SendTo uses Google AdMob (Google Mobile Ads SDK). For advertising, analytics, and fraud prevention, the SDK automatically collects and sends Google IP addresses (which can indicate approximate location), app/ad interactions, diagnostic and performance information, and device/account identifiers such as advertising IDs and app set IDs. See <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google's SDK data disclosure</a>. SendTo does not supply selected file contents, SMB credentials, or information obtained from Drive to the SDK as advertising targeting data.</p>
+<p>SendTo uses Google AdMob (Google Mobile Ads SDK). For advertising, analytics, and fraud prevention, the SDK automatically collects and sends Google IP addresses (which can indicate approximate location), app/ad interactions, diagnostic and performance information, and device/account identifiers such as advertising IDs and app set IDs. See <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google's SDK data disclosure</a>. SendTo does not supply selected file contents, SMB credentials, or information obtained from Google Drive or Google Photos to the SDK as advertising targeting data.</p>
 <p>You can use Android's advertising ID controls to delete or reset your advertising ID where supported. Changing the advertising ID does not stop all SDK communications or data collection.</p>
 <p>Banner ads are not loaded while the app recognizes your ad-removal license as purchased. Ads may appear if purchase restoration has not completed, for example after reinstallation. Purchase checks with Google Play continue after purchase; buying the license does not automatically delete information Google previously collected.</p>
 <h3>5. Ad-removal license and purchases</h3>
@@ -122,8 +126,8 @@ footer { margin-top: 36px; padding-top: 20px; border-top: 1px solid #ded7ed; }
 <ul>
 <li>Destination information remains on your device until you delete the destination. Deletion removes its settings and associated stored SMB password and requests Android to remove/disable the corresponding sharing shortcuts.</li>
 <li>Other local settings can be changed or removed through settings changes, Android's app-data deletion, or uninstallation. Manage backup copies through your device or backup service settings.</li>
-<li>Deleting a destination or uninstalling SendTo does not delete files transferred to a NAS, Google Drive, OneDrive, or Dropbox. Delete these separately using the destination's management tools.</li>
-<li>You can revoke Drive authorization through <a href="https://myaccount.google.com/connections">Google Account connections</a>. Revoking access does not delete transferred files. Deleting a destination within SendTo does not itself revoke Google's authorization.</li>
+<li>Deleting a destination or uninstalling SendTo does not delete files transferred to a NAS, Google Drive, Google Photos, OneDrive, Dropbox, or device/SD card folder. Delete these separately using the destination's management tools.</li>
+<li>You can revoke Google Drive and Google Photos authorization through <a href="https://myaccount.google.com/connections">Google Account connections</a>. Revoking access does not delete transferred files. Deleting a destination within SendTo does not itself revoke Google's authorization.</li>
 <li>Google retains advertising and purchase records according to its own policies. Clearing app data does not cancel or refund a purchase.</li>
 </ul>
 <p>If you email support, the developer receives your email address, message, and any optional attachments, uses them to respond and investigate issues, and retains them as necessary for these purposes and applicable obligations. Do not send unnecessary passwords or confidential files. Contact the address above to inquire about or request deletion of support information held by the developer. You manage information on your device and destinations that the developer does not possess.</p>
