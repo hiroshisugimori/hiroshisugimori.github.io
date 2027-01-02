@@ -4,7 +4,10 @@
   "title": {
     "ja": "すしティア表",
     "en": "Sushi Tier List",
-    "ko": "초밥 티어표"
+    "ko": "초밥 티어표",
+    "es": "Clasificación de sushi",
+    "pt": "Ranking de sushi",
+    "id": "Peringkat sushi"
   },
   "initialRanks": [
     {
@@ -12,7 +15,10 @@
       "name": {
         "ja": "S",
         "en": "S",
-        "ko": "S"
+        "ko": "S",
+        "es": "S",
+        "pt": "S",
+        "id": "S"
       }
     },
     {
@@ -20,7 +26,10 @@
       "name": {
         "ja": "A",
         "en": "A",
-        "ko": "A"
+        "ko": "A",
+        "es": "A",
+        "pt": "A",
+        "id": "A"
       }
     },
     {
@@ -28,7 +37,10 @@
       "name": {
         "ja": "B",
         "en": "B",
-        "ko": "B"
+        "ko": "B",
+        "es": "B",
+        "pt": "B",
+        "id": "B"
       }
     },
     {
@@ -36,7 +48,10 @@
       "name": {
         "ja": "C",
         "en": "C",
-        "ko": "C"
+        "ko": "C",
+        "es": "C",
+        "pt": "C",
+        "id": "C"
       }
     },
     {
@@ -44,7 +59,10 @@
       "name": {
         "ja": "D",
         "en": "D",
-        "ko": "D"
+        "ko": "D",
+        "es": "D",
+        "pt": "D",
+        "id": "D"
       }
     }
   ],
@@ -54,7 +72,10 @@
       "name": {
         "ja": "まぐろ",
         "en": "Tuna",
-        "ko": "참치"
+        "ko": "참치",
+        "es": "Atún",
+        "pt": "Atum",
+        "id": "Tuna"
       }
     },
     {
@@ -62,7 +83,10 @@
       "name": {
         "ja": "サーモン",
         "en": "Salmon",
-        "ko": "연어"
+        "ko": "연어",
+        "es": "Salmón",
+        "pt": "Salmão",
+        "id": "Salmon"
       }
     },
     {
@@ -70,7 +94,10 @@
       "name": {
         "ja": "いくら",
         "en": "Salmon roe",
-        "ko": "연어알"
+        "ko": "연어알",
+        "es": "Huevas de salmón",
+        "pt": "Ovas de salmão",
+        "id": "Telur salmon"
       }
     },
     {
@@ -78,7 +105,10 @@
       "name": {
         "ja": "うに",
         "en": "Sea urchin",
-        "ko": "성게알"
+        "ko": "성게알",
+        "es": "Erizo de mar",
+        "pt": "Ouriço-do-mar",
+        "id": "Bulu babi"
       }
     },
     {
@@ -86,7 +116,10 @@
       "name": {
         "ja": "えび",
         "en": "Shrimp",
-        "ko": "새우"
+        "ko": "새우",
+        "es": "Camarón",
+        "pt": "Camarão",
+        "id": "Udang"
       }
     },
     {
@@ -94,7 +127,10 @@
       "name": {
         "ja": "いか",
         "en": "Squid",
-        "ko": "오징어"
+        "ko": "오징어",
+        "es": "Calamar",
+        "pt": "Lula",
+        "id": "Cumi-cumi"
       }
     },
     {
@@ -102,7 +138,10 @@
       "name": {
         "ja": "たこ",
         "en": "Octopus",
-        "ko": "문어"
+        "ko": "문어",
+        "es": "Pulpo",
+        "pt": "Polvo",
+        "id": "Gurita"
       }
     },
     {
@@ -110,7 +149,10 @@
       "name": {
         "ja": "ほたて",
         "en": "Scallop",
-        "ko": "가리비"
+        "ko": "가리비",
+        "es": "Vieira",
+        "pt": "Vieira",
+        "id": "Kerang simping"
       }
     },
     {
@@ -118,7 +160,10 @@
       "name": {
         "ja": "はまち",
         "en": "Yellowtail",
-        "ko": "방어"
+        "ko": "방어",
+        "es": "Pez de cola amarilla",
+        "pt": "Olhete",
+        "id": "Ikan ekor kuning"
       }
     },
     {
@@ -126,7 +171,10 @@
       "name": {
         "ja": "たい",
         "en": "Sea bream",
-        "ko": "도미"
+        "ko": "도미",
+        "es": "Dorada",
+        "pt": "Pargo",
+        "id": "Ikan tai"
       }
     },
     {
@@ -134,7 +182,10 @@
       "name": {
         "ja": "あじ",
         "en": "Horse mackerel",
-        "ko": "전갱이"
+        "ko": "전갱이",
+        "es": "Jurel",
+        "pt": "Carapau",
+        "id": "Ikan selar"
       }
     },
     {
@@ -142,7 +193,10 @@
       "name": {
         "ja": "しめさば",
         "en": "Cured mackerel",
-        "ko": "초절임 고등어"
+        "ko": "초절임 고등어",
+        "es": "Caballa marinada",
+        "pt": "Cavalinha marinada",
+        "id": "Makerel berbumbu cuka"
       }
     },
     {
@@ -150,7 +204,10 @@
       "name": {
         "ja": "大とろ",
         "en": "Fatty tuna",
-        "ko": "참치 대뱃살"
+        "ko": "참치 대뱃살",
+        "es": "Ventresca de atún",
+        "pt": "Barriga de atum",
+        "id": "Perut tuna berlemak"
       }
     },
     {
@@ -158,7 +215,10 @@
       "name": {
         "ja": "ねぎとろ",
         "en": "Minced tuna with scallions",
-        "ko": "네기토로"
+        "ko": "네기토로",
+        "es": "Atún picado con cebollín",
+        "pt": "Atum picado com cebolinha",
+        "id": "Tuna cincang dengan daun bawang"
       }
     },
     {
@@ -166,7 +226,10 @@
       "name": {
         "ja": "あなご",
         "en": "Conger eel",
-        "ko": "붕장어"
+        "ko": "붕장어",
+        "es": "Congrio",
+        "pt": "Congro",
+        "id": "Belut laut"
       }
     },
     {
@@ -174,7 +237,10 @@
       "name": {
         "ja": "うなぎ",
         "en": "Eel",
-        "ko": "장어"
+        "ko": "장어",
+        "es": "Anguila",
+        "pt": "Enguia",
+        "id": "Sidat"
       }
     },
     {
@@ -182,7 +248,10 @@
       "name": {
         "ja": "たまご",
         "en": "Omelet",
-        "ko": "계란"
+        "ko": "계란",
+        "es": "Tortilla japonesa",
+        "pt": "Omelete japonesa",
+        "id": "Telur dadar Jepang"
       }
     },
     {
@@ -190,7 +259,10 @@
       "name": {
         "ja": "かっぱ巻き",
         "en": "Cucumber roll",
-        "ko": "오이말이"
+        "ko": "오이말이",
+        "es": "Rollo de pepino",
+        "pt": "Enrolado de pepino",
+        "id": "Gulungan mentimun"
       }
     },
     {
@@ -198,7 +270,10 @@
       "name": {
         "ja": "鉄火巻き",
         "en": "Tuna roll",
-        "ko": "참치말이"
+        "ko": "참치말이",
+        "es": "Rollo de atún",
+        "pt": "Enrolado de atum",
+        "id": "Gulungan tuna"
       }
     },
     {
@@ -206,7 +281,10 @@
       "name": {
         "ja": "いなりずし",
         "en": "Inari sushi",
-        "ko": "유부초밥"
+        "ko": "유부초밥",
+        "es": "Sushi inari",
+        "pt": "Sushi inari",
+        "id": "Sushi inari"
       }
     }
   ]
