@@ -1,0 +1,213 @@
+{
+  "id": "0ae09917-b44e-4ef7-ac20-a71e7f286102",
+  "createdAt": "2027-01-02",
+  "title": {
+    "ja": "すしティア表",
+    "en": "Sushi Tier List",
+    "ko": "초밥 티어표"
+  },
+  "initialRanks": [
+    {
+      "id": 1,
+      "name": {
+        "ja": "S",
+        "en": "S",
+        "ko": "S"
+      }
+    },
+    {
+      "id": 2,
+      "name": {
+        "ja": "A",
+        "en": "A",
+        "ko": "A"
+      }
+    },
+    {
+      "id": 3,
+      "name": {
+        "ja": "B",
+        "en": "B",
+        "ko": "B"
+      }
+    },
+    {
+      "id": 4,
+      "name": {
+        "ja": "C",
+        "en": "C",
+        "ko": "C"
+      }
+    },
+    {
+      "id": 5,
+      "name": {
+        "ja": "D",
+        "en": "D",
+        "ko": "D"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": 1,
+      "name": {
+        "ja": "まぐろ",
+        "en": "Tuna",
+        "ko": "참치"
+      }
+    },
+    {
+      "id": 2,
+      "name": {
+        "ja": "サーモン",
+        "en": "Salmon",
+        "ko": "연어"
+      }
+    },
+    {
+      "id": 3,
+      "name": {
+        "ja": "いくら",
+        "en": "Salmon roe",
+        "ko": "연어알"
+      }
+    },
+    {
+      "id": 4,
+      "name": {
+        "ja": "うに",
+        "en": "Sea urchin",
+        "ko": "성게알"
+      }
+    },
+    {
+      "id": 5,
+      "name": {
+        "ja": "えび",
+        "en": "Shrimp",
+        "ko": "새우"
+      }
+    },
+    {
+      "id": 6,
+      "name": {
+        "ja": "いか",
+        "en": "Squid",
+        "ko": "오징어"
+      }
+    },
+    {
+      "id": 7,
+      "name": {
+        "ja": "たこ",
+        "en": "Octopus",
+        "ko": "문어"
+      }
+    },
+    {
+      "id": 8,
+      "name": {
+        "ja": "ほたて",
+        "en": "Scallop",
+        "ko": "가리비"
+      }
+    },
+    {
+      "id": 9,
+      "name": {
+        "ja": "はまち",
+        "en": "Yellowtail",
+        "ko": "방어"
+      }
+    },
+    {
+      "id": 10,
+      "name": {
+        "ja": "たい",
+        "en": "Sea bream",
+        "ko": "도미"
+      }
+    },
+    {
+      "id": 11,
+      "name": {
+        "ja": "あじ",
+        "en": "Horse mackerel",
+        "ko": "전갱이"
+      }
+    },
+    {
+      "id": 12,
+      "name": {
+        "ja": "しめさば",
+        "en": "Cured mackerel",
+        "ko": "초절임 고등어"
+      }
+    },
+    {
+      "id": 13,
+      "name": {
+        "ja": "大とろ",
+        "en": "Fatty tuna",
+        "ko": "참치 대뱃살"
+      }
+    },
+    {
+      "id": 14,
+      "name": {
+        "ja": "ねぎとろ",
+        "en": "Minced tuna with scallions",
+        "ko": "네기토로"
+      }
+    },
+    {
+      "id": 15,
+      "name": {
+        "ja": "あなご",
+        "en": "Conger eel",
+        "ko": "붕장어"
+      }
+    },
+    {
+      "id": 16,
+      "name": {
+        "ja": "うなぎ",
+        "en": "Eel",
+        "ko": "장어"
+      }
+    },
+    {
+      "id": 17,
+      "name": {
+        "ja": "たまご",
+        "en": "Omelet",
+        "ko": "계란"
+      }
+    },
+    {
+      "id": 18,
+      "name": {
+        "ja": "かっぱ巻き",
+        "en": "Cucumber roll",
+        "ko": "오이말이"
+      }
+    },
+    {
+      "id": 19,
+      "name": {
+        "ja": "鉄火巻き",
+        "en": "Tuna roll",
+        "ko": "참치말이"
+      }
+    },
+    {
+      "id": 20,
+      "name": {
+        "ja": "いなりずし",
+        "en": "Inari sushi",
+        "ko": "유부초밥"
+      }
+    }
+  ]
+}
