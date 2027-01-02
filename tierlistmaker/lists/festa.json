@@ -1,0 +1,165 @@
+{
+  "id": "9e86b879-72ac-40ef-8268-e9a0e60344b3",
+  "createdAt": "2027-01-02",
+  "title": {
+    "ja": "Festaティア表（ブラジルの誕生日のお菓子）",
+    "en": "Brazilian Birthday Party Sweets Tier List",
+    "es": "Clasificación de dulces de fiesta brasileños",
+    "pt": "Ranking de Docinhos de Festa",
+    "id": "Tier List Manisan Pesta Ulang Tahun Brasil"
+  },
+  "initialRanks": [
+    {
+      "id": 1,
+      "name": {
+        "ja": "S",
+        "en": "S",
+        "es": "S",
+        "pt": "S",
+        "id": "S"
+      }
+    },
+    {
+      "id": 2,
+      "name": {
+        "ja": "A",
+        "en": "A",
+        "es": "A",
+        "pt": "A",
+        "id": "A"
+      }
+    },
+    {
+      "id": 3,
+      "name": {
+        "ja": "B",
+        "en": "B",
+        "es": "B",
+        "pt": "B",
+        "id": "B"
+      }
+    },
+    {
+      "id": 4,
+      "name": {
+        "ja": "C",
+        "en": "C",
+        "es": "C",
+        "pt": "C",
+        "id": "C"
+      }
+    },
+    {
+      "id": 5,
+      "name": {
+        "ja": "D",
+        "en": "D",
+        "es": "D",
+        "pt": "D",
+        "id": "D"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": 1,
+      "name": {
+        "ja": "ブリガデイロ",
+        "en": "Brigadeiro",
+        "es": "Brigadeiro",
+        "pt": "Brigadeiro",
+        "id": "Brigadeiro"
+      }
+    },
+    {
+      "id": 2,
+      "name": {
+        "ja": "ベイジーニョ",
+        "en": "Beijinho",
+        "es": "Beijinho",
+        "pt": "Beijinho",
+        "id": "Beijinho"
+      }
+    },
+    {
+      "id": 3,
+      "name": {
+        "ja": "カジュジーニョ",
+        "en": "Cajuzinho",
+        "es": "Cajuzinho",
+        "pt": "Cajuzinho",
+        "id": "Cajuzinho"
+      }
+    },
+    {
+      "id": 4,
+      "name": {
+        "ja": "ビショ・ジ・ペ",
+        "en": "Bicho de pé",
+        "es": "Bicho de pé",
+        "pt": "Bicho de pé",
+        "id": "Bicho de pé"
+      }
+    },
+    {
+      "id": 5,
+      "name": {
+        "ja": "カザジーニョ",
+        "en": "Casadinho",
+        "es": "Casadinho",
+        "pt": "Casadinho",
+        "id": "Casadinho"
+      }
+    },
+    {
+      "id": 6,
+      "name": {
+        "ja": "オーリョ・ジ・ソグラ",
+        "en": "Olho de sogra",
+        "es": "Olho de sogra",
+        "pt": "Olho de sogra",
+        "id": "Olho de sogra"
+      }
+    },
+    {
+      "id": 7,
+      "name": {
+        "ja": "キンジン",
+        "en": "Quindim",
+        "es": "Quindim",
+        "pt": "Quindim",
+        "id": "Quindim"
+      }
+    },
+    {
+      "id": 8,
+      "name": {
+        "ja": "カマフェウ",
+        "en": "Camafeu",
+        "es": "Camafeu",
+        "pt": "Camafeu",
+        "id": "Camafeu"
+      }
+    },
+    {
+      "id": 9,
+      "name": {
+        "ja": "白いブリガデイロ",
+        "en": "Brigadeiro branco",
+        "es": "Brigadeiro branco",
+        "pt": "Brigadeiro branco",
+        "id": "Brigadeiro branco"
+      }
+    },
+    {
+      "id": 10,
+      "name": {
+        "ja": "ペ・ジ・モレッキ",
+        "en": "Pé de moleque",
+        "es": "Pé de moleque",
+        "pt": "Pé de moleque",
+        "id": "Pé de moleque"
+      }
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": "00b074aa-3a8b-4144-a93a-010278db1980",
+  "createdAt": "2027-01-02",
+  "title": {
+    "ja": "タコスティア表",
+    "en": "Taco Tier List",
+    "es": "Tier List de Tacos Mexicanos",
+    "pt": "Ranking de tacos mexicanos",
+    "id": "Tier List Taco Meksiko"
+  },
+  "initialRanks": [
+    {
+      "id": 1,
+      "name": {
+        "ja": "S",
+        "en": "S",
+        "es": "S",
+        "pt": "S",
+        "id": "S"
+      }
+    },
+    {
+      "id": 2,
+      "name": {
+        "ja": "A",
+        "en": "A",
+        "es": "A",
+        "pt": "A",
+        "id": "A"
+      }
+    },
+    {
+      "id": 3,
+      "name": {
+        "ja": "B",
+        "en": "B",
+        "es": "B",
+        "pt": "B",
+        "id": "B"
+      }
+    },
+    {
+      "id": 4,
+      "name": {
+        "ja": "C",
+        "en": "C",
+        "es": "C",
+        "pt": "C",
+        "id": "C"
+      }
+    },
+    {
+      "id": 5,
+      "name": {
+        "ja": "D",
+        "en": "D",
+        "es": "D",
+        "pt": "D",
+        "id": "D"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": 1,
+      "name": {
+        "ja": "アル・パストール（味付け豚肉）",
+        "en": "Al pastor",
+        "es": "Al pastor",
+        "pt": "Al pastor",
+        "id": "Al pastor"
+      }
+    },
+    {
+      "id": 2,
+      "name": {
+        "ja": "カルニタス（豚肉の油煮）",
+        "en": "Carnitas",
+        "es": "Carnitas",
+        "pt": "Carnitas",
+        "id": "Carnitas"
+      }
+    },
+    {
+      "id": 3,
+      "name": {
+        "ja": "スアデロ（牛肉の柔らか煮）",
+        "en": "Suadero",
+        "es": "Suadero",
+        "pt": "Suadero",
+        "id": "Suadero"
+      }
+    },
+    {
+      "id": 4,
+      "name": {
+        "ja": "バルバコア（蒸し焼き肉）",
+        "en": "Barbacoa",
+        "es": "Barbacoa",
+        "pt": "Barbacoa",
+        "id": "Barbacoa"
+      }
+    },
+    {
+      "id": 5,
+      "name": {
+        "ja": "ビリア（肉のスパイス煮）",
+        "en": "Birria",
+        "es": "Birria",
+        "pt": "Birria",
+        "id": "Birria"
+      }
+    },
+    {
+      "id": 6,
+      "name": {
+        "ja": "カンペチャーノ（ミックス）",
+        "en": "Campechano",
+        "es": "Campechano",
+        "pt": "Campechano",
+        "id": "Campechano"
+      }
+    },
+    {
+      "id": 7,
+      "name": {
+        "ja": "チョリソー",
+        "en": "Chorizo",
+        "es": "Chorizo",
+        "pt": "Chorizo",
+        "id": "Chorizo"
+      }
+    },
+    {
+      "id": 8,
+      "name": {
+        "ja": "レングア（牛タン）",
+        "en": "Lengua",
+        "es": "Lengua",
+        "pt": "Lengua",
+        "id": "Lengua"
+      }
+    },
+    {
+      "id": 9,
+      "name": {
+        "ja": "トリパ（ホルモン）",
+        "en": "Tripa",
+        "es": "Tripa",
+        "pt": "Tripa",
+        "id": "Tripa"
+      }
+    },
+    {
+      "id": 10,
+      "name": {
+        "ja": "カベサ（頭肉）",
+        "en": "Cabeza",
+        "es": "Cabeza",
+        "pt": "Cabeza",
+        "id": "Cabeza"
+      }
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": "e6e53057-efe7-4fb7-97f2-43266e0e9323",
+  "createdAt": "2027-01-02",
+  "title": {
+    "ja": "ワルテグのおかずティア表",
+    "en": "Warteg Side Dish Tier List",
+    "es": "Clasificación de platos de warteg",
+    "pt": "Ranking de pratos de warteg",
+    "id": "Tier List Lauk Warteg"
+  },
+  "initialRanks": [
+    {
+      "id": 1,
+      "name": {
+        "ja": "S",
+        "en": "S",
+        "es": "S",
+        "pt": "S",
+        "id": "S"
+      }
+    },
+    {
+      "id": 2,
+      "name": {
+        "ja": "A",
+        "en": "A",
+        "es": "A",
+        "pt": "A",
+        "id": "A"
+      }
+    },
+    {
+      "id": 3,
+      "name": {
+        "ja": "B",
+        "en": "B",
+        "es": "B",
+        "pt": "B",
+        "id": "B"
+      }
+    },
+    {
+      "id": 4,
+      "name": {
+        "ja": "C",
+        "en": "C",
+        "es": "C",
+        "pt": "C",
+        "id": "C"
+      }
+    },
+    {
+      "id": 5,
+      "name": {
+        "ja": "D",
+        "en": "D",
+        "es": "D",
+        "pt": "D",
+        "id": "D"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": 1,
+      "name": {
+        "ja": "テンペの甘辛炒め",
+        "en": "Tempe Orek",
+        "es": "Tempe Orek",
+        "pt": "Tempe Orek",
+        "id": "Tempe Orek"
+      }
+    },
+    {
+      "id": 2,
+      "name": {
+        "ja": "ゆで卵のチリソース和え",
+        "en": "Telur Balado",
+        "es": "Telur Balado",
+        "pt": "Telur Balado",
+        "id": "Telur Balado"
+      }
+    },
+    {
+      "id": 3,
+      "name": {
+        "ja": "インドネシア風フライドチキン",
+        "en": "Ayam Goreng",
+        "es": "Ayam Goreng",
+        "pt": "Ayam Goreng",
+        "id": "Ayam Goreng"
+      }
+    },
+    {
+      "id": 4,
+      "name": {
+        "ja": "揚げ豆腐",
+        "en": "Tahu Goreng",
+        "es": "Tahu Goreng",
+        "pt": "Tahu Goreng",
+        "id": "Tahu Goreng"
+      }
+    },
+    {
+      "id": 5,
+      "name": {
+        "ja": "じゃがいもの揚げ団子",
+        "en": "Perkedel Kentang",
+        "es": "Perkedel Kentang",
+        "pt": "Perkedel Kentang",
+        "id": "Perkedel Kentang"
+      }
+    },
+    {
+      "id": 6,
+      "name": {
+        "ja": "牛皮の煮込み",
+        "en": "Kikil",
+        "es": "Kikil",
+        "pt": "Kikil",
+        "id": "Kikil"
+      }
+    },
+    {
+      "id": 7,
+      "name": {
+        "ja": "スマガツオのチリソース和え",
+        "en": "Tongkol Balado",
+        "es": "Tongkol Balado",
+        "pt": "Tongkol Balado",
+        "id": "Tongkol Balado"
+      }
+    },
+    {
+      "id": 8,
+      "name": {
+        "ja": "インドネシア風卵焼き",
+        "en": "Telur Dadar",
+        "es": "Telur Dadar",
+        "pt": "Telur Dadar",
+        "id": "Telur Dadar"
+      }
+    },
+    {
+      "id": 9,
+      "name": {
+        "ja": "鶏もつの唐揚げ",
+        "en": "Usus Goreng",
+        "es": "Usus Goreng",
+        "pt": "Usus Goreng",
+        "id": "Usus Goreng"
+      }
+    },
+    {
+      "id": 10,
+      "name": {
+        "ja": "じゃがいものチリ炒め",
+        "en": "Kentang Balado",
+        "es": "Kentang Balado",
+        "pt": "Kentang Balado",
+        "id": "Kentang Balado"
+      }
+    }
+  ]
+}
